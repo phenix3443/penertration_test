@@ -1,0 +1,16 @@
+{
+  "title": "penertration_test",
+  "description": "渗透测试练习",
+  "navigation": {
+    "项目介绍": "#overview",
+    "许可": "#license",
+    "问题反馈": "https://github.com/phenix3443/penertration_test/issues"
+  },
+  "badges": [
+    {
+      "label": "License",
+      "url": "https://github.com/phenix3443/penertration_test/blob/master/LICENSE",
+      "image": "https://img.shields.io/github/license/phenix3443/penertration_test"
+    }
+  ]
+}
